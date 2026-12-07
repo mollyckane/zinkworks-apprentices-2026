@@ -1,0 +1,103 @@
+:root {
+    --brand: 58, 110, 108;
+    --bs-primary-rgb: var(--brand);
+
+    --teal-dark: rgb(58, 110, 108);
+    --gold: #c59509;
+    --gold-hover: #d9a512;
+    --gold-active: #a87e07;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--teal-dark);
+    padding-bottom: 50px;
+}
+
+@media (min-width: 768px) {
+    body {
+        padding-bottom: 70px;
+    }
+}
+
+/* navbar */
+.navbar {
+    --bs-navbar-brand-color: #ffffff;
+    background-color: var(--teal-dark);
+}
+
+.navbar .nav-link.active {
+    font-weight: 700;
+}
+
+.navbar-brand {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+@media (min-width: 768px) {
+    .nav-aligned {
+        padding-inline: calc(100% / 12 + 12px); 
+    }
+}
+
+/* links */
+a{
+    color: var(--gold);
+}
+
+a:hover{
+    color: var(--gold-hover);
+}
+
+/* images */
+/* .hero-img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 1rem;
+} */
+
+.banner-img {
+    width: 100%;
+    aspect-ratio: 21 / 9;
+    object-fit: cover;
+    display: block;
+    object-position: center 25%;
+}
+
+@media (min-width: 768px) {
+    .banner-img { aspect-ratio: 40 / 9; }
+}
+
+/* "why lists work" list */
+.why-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 2px dashed rgba(58, 110, 108, 0.25);
+}
+
+.why-list li:last-child {
+    border-bottom: none;
+}
+
+.why-list li h5 {
+    font-weight: 700;
+    margin: 0.5rem 0 0.4rem;
+}
+
+.why-list li p {
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    .why-list li {
+        padding: 0.5rem 1.5rem;
+        border-bottom: none;
+        border-right: 2px dashed rgba(58, 110, 108, 0.25);
+    }
+
+    .why-list li:first-child { padding-left: 0; }
+
+    .why-list li:last-child { border-right: none; }
+}
