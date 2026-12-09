@@ -1,0 +1,45 @@
+/* contact form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 2rem;
+}
+
+.contact-form label {
+    font-family: Silkscreen, 'Consolas', monospace;
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    font-family: Handjet, 'Consolas', monospace;
+    font-size: 16px;
+    color: var(--main-color);
+    padding: 0.5rem;
+    border: 1px dashed var(--main-color);
+    background: #fff url(../images/utilities/background-pattern-002.jpg);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #e0559a;
+    box-shadow: 2px 2px 10px pink;
+}
+
+/* contact details */
+.contact-list li {
+    margin-bottom: 0.5rem;
+}
+
+.contact-list li svg {
+    padding-right: 0.5rem;
+}

@@ -1,0 +1,167 @@
+/* to-do page */
+/* to-do box uses the theme colours for its text */
+.todo-box {
+    color: var(--main-color);
+}
+
+.todo-box .todo-list input[type="checkbox"] {
+    accent-color: var(--accent-color);
+}
+
+.todo-form {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.todo-form input {
+    flex: 1;             
+}
+
+.todo-form .form-button {
+    margin-top: 0;
+}
+
+.todo-form input {
+    font-family: Handjet, 'Consolas', monospace;
+    font-size: 16px;
+    color: var(--main-color);
+    padding: 0.5rem;
+    border: 1px dashed var(--main-color);
+    background: #fff url(../images/utilities/background-pattern-002.jpg);
+}
+
+.todo-form input:focus {
+    outline: none;
+    border-color: #e0559a;
+    box-shadow: 2px 2px 10px pink;
+}
+
+.todo-list {
+    margin: 1rem 0;
+    border: 1px dashed var(--main-color);
+    background-image: url(../images/utilities/background-pattern-002.jpg);
+    max-height: 480px;    /* the list stops growing at this height... */
+    overflow-y: auto;     /* ...and a scrollbar appears for the rest */
+    scrollbar-color: var(--main-color) var(--main-background-color); /* thumb, track - follows the theme */
+    scrollbar-width: thin;
+}
+
+.todo-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-bottom: 1px dashed var(--main-color);
+}
+
+.todo-list li:last-child {
+    border-bottom: none;
+}
+
+.todo-list input[type="checkbox"] {
+    accent-color: #e0559a;
+    cursor: pointer;
+}
+
+.todo-list li.done span {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.delete-button {
+    margin-left: auto;   
+    background: none;
+    border: none;
+    color: var(--main-color);
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    color: var(--accent-color);
+}
+
+.empty-message {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.how-to-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.divider {
+    text-align: center;
+}
+
+/* icon sizes */
+.icon-plant     { width: 27px; }  
+.icon-tabby     { width: 30px; }
+.icon-bow       { width: 40px; margin-left: -5px; }  
+.icon-bear      { width: 32px; }  
+.icon-black-cat { width: 34px; } 
+.icon-kitty     { width: 72px; } 
+
+.icon-kitty {
+    display: block;
+    margin: 0 auto 1.5rem;
+}
+
+/* themes*/
+.theme-cream {
+    --main-background-color: rgb(252, 248, 244);
+    --main-color: #664343;
+    --accent-color: #e0559a;
+}
+
+.theme-pink {
+    --main-background-color: #ffe4ef;
+    --main-color: #8a3b5c;
+    --accent-color: #e0559a;
+}
+
+.theme-lilac {
+    --main-background-color: #efe6ff;
+    --main-color: #5b4683;
+    --accent-color: #9b6fe0;
+}
+
+.theme-mint {
+    --main-background-color: #e3f6ec;
+    --main-color: #2f6b4f;
+    --accent-color: #3fae7a;
+}
+
+.theme-sky {
+    --main-background-color: #e3f1ff;
+    --main-color: #34587d;
+    --accent-color: #4a90d9;
+}
+
+.theme-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.theme-button {
+    padding: 0.3rem 0.6rem;
+    font-family: Handjet, 'Consolas', monospace;
+    font-size: 16px;
+    color: var(--main-color);
+    background-color: var(--main-background-color);
+    border: 1px dashed var(--main-color);
+    cursor: pointer;
+}
+
+.theme-button:hover {
+    transform: scale(1.08);
+}
+
+.theme-button.selected {
+    border-style: solid;
+    box-shadow: 2px 2px 0 var(--main-color);
+}

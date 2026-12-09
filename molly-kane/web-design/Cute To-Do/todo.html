@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List | MK</title>
+    <link rel="preload" href="fonts/Handjet.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="fonts/Silkscreen-Regular.ttf" as="font" type="font/ttf" crossorigin>
+    <script src="https://kit.fontawesome.com/5a395ff7c8.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="images/todo-logo-16x16.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/todo.css">
+</head>
+
+<body class="wallpaper-background">
+    <!-- nav -->
+    <div id="navbar"></div>
+    <!-- main -->
+    <main class="container main-grid">
+        <div class="box container-border background-color box-full">
+            <h3>My To-Do List ⋆˚✿˖°</h3>
+            <p>Write down your tasks and tick them off one by one! ₊˚⊹ᰔ</p>
+        </div>
+
+        <!-- the to-do list (its colours change with the theme buttons) -->
+        <div id="todo-box" class="box container-border background-color todo-box box-wide-right theme-cream">
+            <h3>
+                <img src="images/icons/bear-biscuit.webp" alt="" class="pixel-icon icon-bear">
+                to-do today ⏾
+            </h3>
+
+            <!-- box to type a new task -->
+            <form id="todo-form" class="todo-form">
+                <label for="todo-input" class="visually-hidden">New task</label>
+                <input type="text" id="todo-input" placeholder="add a task...">
+                <button type="submit" class="form-button">Add</button>
+            </form>
+
+            <!-- the tasks go in here (added by js/todo.js) -->
+            <ul id="todo-list" class="todo-list"></ul>
+
+            <!-- shown when there are no tasks -->
+            <p id="empty-message" class="empty-message">nothing to do! ≽^• ˕ • ྀི≼</p>
+        </div>
+
+        <!-- how to use -->
+        <div class="box background-color lace-frame box-small">
+            <h3>How to use</h3>
+            <ul class="how-to-list">
+                <li>
+                    <img src="images/icons/plant-in-pot.webp" alt="" class="pixel-icon icon-plant">
+                    Type a task and press Add
+                </li>
+                <li>
+                    <img src="images/icons/tabby-cat.webp" alt="" class="pixel-icon icon-tabby">
+                    Tick the box when it's done
+                </li>
+                <li>
+                    <img src="images/icons/bow-purple.webp" alt="" class="pixel-icon icon-bow">
+                    Press ✕ to delete a task
+                </li>
+            </ul>
+        </div>
+
+        <!-- theme picker -->
+        <div class="box container-border background-color box-small">
+            <h3>
+                <img src="images/icons/black-cat-swish.webp" alt="" class="pixel-icon icon-black-cat">
+                Themes
+            </h3>
+            <p>Pick a colour for your list °❀⋆.ೃ࿔*:･</p>
+            <div class="theme-buttons">
+                <button type="button" class="theme-button theme-cream selected" data-theme="cream">cream</button>
+                <button type="button" class="theme-button theme-pink" data-theme="pink">pink</button>
+                <button type="button" class="theme-button theme-lilac" data-theme="lilac">lilac</button>
+                <button type="button" class="theme-button theme-mint" data-theme="mint">mint</button>
+                <button type="button" class="theme-button theme-sky" data-theme="sky">sky</button>
+            </div>
+            <p class="divider">‿̩͙⊱༒༻♱༺༒⊰‿̩͙</p>
+            <img src="images/icons/green-kitty.gif" alt="Pixel art green kitty" class="pixel-icon icon-kitty">
+        </div>
+
+    </main>
+
+    <footer>
+        created by molly kane &copy; all rights reserved 2026
+    </footer>
+    <script src="js/navbar.js"></script>
+    <script src="js/todo.js"></script>
+</body>
+
+</html>
