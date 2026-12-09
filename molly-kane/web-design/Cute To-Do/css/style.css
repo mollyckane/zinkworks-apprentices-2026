@@ -160,6 +160,11 @@ img{
     background-color: var(--main-background-color) ;
 }
 
+.repeating-pattern-rose{
+    background: #f9f9f2 url(../images/utilities/rose-lattice.gif) fixed;
+    min-height: 300px;
+}
+
 /* containers + grids */
 .container {
     max-width: 740px;
@@ -205,6 +210,17 @@ img{
 .box-wide-right {
     grid-column: 2 / 4;
     grid-row: 2 / 4;
+}
+
+.box.repeating-pattern-rose{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box.repeating-pattern-rose p{
+    padding: 1rem;
+    background-color: #f9f9f2;
 }
 
 /* mobile: stack everything */
