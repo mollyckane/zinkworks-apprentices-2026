@@ -85,7 +85,7 @@ todoForm.addEventListener("submit", function (event) {
 });
 
 
-// ---------- themes ----------
+//themes
 
 const todoBox = document.getElementById("todo-box");
 const themeButtons = document.querySelectorAll(".theme-button");
@@ -121,3 +121,8 @@ for (const button of themeButtons) {
 addTask("water the plants");
 addTask("feed the cat");
 addTask("make a cute list");
+
+// print to-do list
+document.querySelector(".print-btn").addEventListener("click", () => {
+    window.print();
+});

@@ -17,21 +17,21 @@
     <!-- nav -->
     <div id="navbar"></div>
     <!-- main -->
-    <main class="container main-grid">
+    <main class="container main-grid printable">
         <div class="box container-border background-color box-full">
             <h3>My To-Do List ⋆˚✿˖°</h3>
             <p>Write down your tasks and tick them off one by one! ₊˚⊹ᰔ</p>
         </div>
 
         <!-- the to-do list (its colours change with the theme buttons) -->
-        <div id="todo-box" class="box container-border background-color todo-box box-wide-right theme-cream">
+        <div id="todo-box" class="box container-border background-color todo-box box-wide-right theme-cream printable-box">
             <h3>
                 <img src="images/icons/bear-biscuit.webp" alt="" class="pixel-icon icon-bear">
                 to-do today ⏾
             </h3>
 
             <!-- box to type a new task -->
-            <form id="todo-form" class="todo-form">
+            <form id="todo-form" class="todo-form no-print">
                 <label for="todo-input" class="visually-hidden">New task</label>
                 <input type="text" id="todo-input" placeholder="add a task...">
                 <button type="submit" class="form-button">Add</button>
@@ -42,10 +42,12 @@
 
             <!-- shown when there are no tasks -->
             <p id="empty-message" class="empty-message">nothing to do! ≽^• ˕ • ྀི≼</p>
+
+            <button type="button" class="form-button print-btn no-print">Print my list</button>
         </div>
 
         <!-- how to use -->
-        <div class="box background-color lace-frame box-small">
+        <div class="box background-color lace-frame box-small how-to-box">
             <h3>How to use</h3>
             <ul class="how-to-list">
                 <li>

@@ -43,3 +43,9 @@
 .contact-list li svg {
     padding-right: 0.5rem;
 }
+
+/* bunny gif: keep it off the bottom edge of its box */
+.bunny-gif {
+    display: block;
+    margin-bottom: 1.5rem;
+}

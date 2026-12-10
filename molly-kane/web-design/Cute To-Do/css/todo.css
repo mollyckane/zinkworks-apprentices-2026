@@ -2,6 +2,8 @@
 /* to-do box uses the theme colours for its text */
 .todo-box {
     color: var(--main-color);
+    display: flex;              /* stack the contents in a column so the */
+    flex-direction: column;     /* print button can be pushed to the bottom */
 }
 
 .todo-box .todo-list input[type="checkbox"] {
@@ -40,9 +42,9 @@
     margin: 1rem 0;
     border: 1px dashed var(--main-color);
     background-image: url(../images/utilities/background-pattern-002.jpg);
-    max-height: 480px;    /* the list stops growing at this height... */
-    overflow-y: auto;     /* ...and a scrollbar appears for the rest */
-    scrollbar-color: var(--main-color) var(--main-background-color); /* thumb, track - follows the theme */
+    max-height: 480px;  
+    overflow-y: auto;    
+    scrollbar-color: var(--main-color) var(--main-background-color);
     scrollbar-width: thin;
 }
 
@@ -86,12 +88,26 @@
     margin-bottom: 1.5rem;
 }
 
+/* print button sits at the bottom centre of the to-do box (looks like the Add button) */
+.print-btn {
+    margin-top: auto;           /* takes up the spare space above it, so it sits at the bottom */
+    margin-bottom: 1.5rem;
+    align-self: center;         /* centre it left-to-right */
+}
+
 .how-to-list li {
     display: flex;
     align-items: center;
     gap: 0.75rem;
     margin-bottom: 1rem;
 }
+
+/* mobile: show the "How to use" box straight after the page title */
+@media (max-width: 767px) {
+    .main-grid .box-full { order: -2; }
+    .how-to-box          { order: -1; }
+}
+
 
 .divider {
     text-align: center;
@@ -104,7 +120,6 @@
 .icon-bear      { width: 32px; }  
 .icon-black-cat { width: 34px; } 
 .icon-kitty     { width: 72px; } 
-
 .icon-kitty {
     display: block;
     margin: 0 auto 1.5rem;
@@ -164,4 +179,35 @@
 .theme-button.selected {
     border-style: solid;
     box-shadow: 2px 2px 0 var(--main-color);
+}
+
+/* print to-do list */
+@media print {
+    .todo-list {
+        max-height: none;    /* don't cut off long lists */
+        overflow: visible;
+        border: none;
+        background: none;
+    }
+
+    .todo-list li {
+        padding: 0.4rem 0;
+        font-size: 20px;
+        border-bottom: 1px solid #ccc;
+    }
+
+    /* smaller bear next to the heading on paper */
+    .printable-box .pixel-icon {
+        width: 20px;
+    }
+
+    /* no ✕ buttons on paper */
+    .delete-button {
+        display: none;
+    }
+
+    /* keep crossed-out tasks readable on paper */
+    .todo-list li.done span {
+        opacity: 1;
+    }
 }

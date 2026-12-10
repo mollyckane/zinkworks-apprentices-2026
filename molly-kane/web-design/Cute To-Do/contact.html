@@ -43,7 +43,7 @@
                 <label for="message">Message</label>
                 <textarea id="message" name="message" rows="6" placeholder="type your message here..." required></textarea>
 
-                <button type="submit" class="form-button">
+                <button type="submit" class="form-button" id="contactFormSend">
                     <i class="fa-solid fa-paper-plane"></i> Send ⚞^. .^⚟
                 </button>
             </form>
@@ -62,7 +62,7 @@
                     <a href="todo.html">Make a list while you wait<br>⚞^. .^⚟</a>
                 </span>
             </p>
-            <img src="images/gifs/flying-bunny.gif" alt="Pixel art flying bunny">
+            <img src="images/gifs/flying-bunny.gif" alt="Pixel art flying bunny" class="bunny-gif">
         </div>
 
         <div class="box background-color lace-frame box-medium">
@@ -75,6 +75,19 @@
         created by molly kane &copy; all rights reserved 2026
     </footer>
     <script src="js/navbar.js"></script>
+    <script>
+        // the "submit" event happens on the form, not the button
+        const contactForm = document.querySelector(".contact-form");
+        contactForm.addEventListener("submit", function (event) {
+            // stop the page from reloading / going anywhere
+            event.preventDefault();
+
+            alert("Form submitted! We will be in contact shortly.");
+
+            // clear the boxes ready for a new message
+            contactForm.reset();
+        });
+    </script>
 </body>
 
 </html>
